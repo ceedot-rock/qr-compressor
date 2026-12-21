@@ -1,3 +1,7 @@
+> **Consolidated into [Slid-Phi-Labs/pcc](https://github.com/Slid-Phi-Labs/pcc) at `qr-compressor/` on 2026-12-21.** This repo is archived; history preserved in the consolidation.
+
+---
+
 # INK
 
 [![Audited checks](https://github.com/ceedot-rock/qr-compressor/actions/workflows/audited-checks.yml/badge.svg)](https://github.com/ceedot-rock/qr-compressor/actions/workflows/audited-checks.yml)
